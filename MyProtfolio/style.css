@@ -1,0 +1,47 @@
+body{
+    font-family: Arial;
+    background-color: #f4f4f4;
+    text-align: center;
+    margin: 0;
+    padding: 0;
+}
+
+header{
+    background-color: darkblue;
+    color: white;
+    padding: 20px;
+}
+
+nav{
+    background-color: black;
+    padding: 15px;
+}
+
+nav a{
+    color: white;
+    text-decoration: none;
+    margin: 15px;
+    font-size: 18px;
+}
+
+section{
+    padding: 20px;
+}
+
+table{
+    margin: auto;
+    border-collapse: collapse;
+    width: 70%;
+}
+
+th, td{
+    padding: 10px;
+}
+
+div{
+    background-color: white;
+    width: 60%;
+    margin: 20px auto;
+    padding: 15px;
+    border-radius: 10px;
+}
